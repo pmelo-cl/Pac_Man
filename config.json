@@ -1,0 +1,23 @@
+{
+    "highscore_filename": "highscores.json",
+    "levels": [
+        { "width": 21, "height": 21, "seed": 1 },
+        { "width": 21, "height": 21, "seed": 2 },
+        { "width": 21, "height": 21, "seed": 3 },
+        { "width": 21, "height": 21, "seed": 4 },
+        { "width": 21, "height": 21, "seed": 5 },
+        { "width": 21, "height": 21, "seed": 6 },
+        { "width": 21, "height": 21, "seed": 7 },
+        { "width": 21, "height": 21, "seed": 8 },
+        { "width": 21, "height": 21, "seed": 9 },
+        { "width": 21, "height": 21, "seed": 10 }
+    ],
+    "total_levels": 10,
+    "lives": 3,
+    "ghost_count": 4,
+    "points_per_pacgum": 10,
+    "points_per_ghost": 200,
+    "level_max_time": 90,
+    "powerup_duration": 7.0,
+    "respawn_delay": 5.0
+} 
